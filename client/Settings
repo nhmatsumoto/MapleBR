@@ -1,0 +1,5 @@
+ServerIP = 127.0.0.1
+ServerPort = 8484
+Width = 800
+Height = 600
+Fullscreen = false

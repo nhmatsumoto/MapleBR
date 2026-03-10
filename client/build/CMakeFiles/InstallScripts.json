@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/nhmatsumoto/MoopleDEV/native_client/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
